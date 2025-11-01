@@ -1,6 +1,6 @@
 # .NET Monitor
 
-Tiny C++ utility which kills `.NET Host` processes taking excessive resources.
+A tiny C++ utility which kills `.NET Host` processes taking excessive resources.
 
 ## Function
 
@@ -18,3 +18,7 @@ dotnetmon # starts the application
 ## Building
 
 Run `build.bat`.
+
+## Prebuilt Binaries
+
+See [releases](https://github.com/lofcz/dotnetmon/releases).
